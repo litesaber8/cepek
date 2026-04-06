@@ -13,7 +13,7 @@
     "electron-pack": "npm run build && electron-builder",
     "android-build": "next build && npx cap sync android",
     "android-open": "npx cap open android",
-    "android-apk": "next build && npx cap sync android && cd android && ./gradlew assembleDebug"
+    "android-apk": "next build && npx cap sync android && cd android && .\\gradlew.bat assembleDebug"
   },
   "build": {
     "appId": "com.danieljuvito.cepek",
